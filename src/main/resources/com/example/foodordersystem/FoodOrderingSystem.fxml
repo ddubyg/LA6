@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.foodordersystem.FoodOrderingSystemController"
+      style="-fx-padding: 20;">
+
+    <HBox spacing="40" alignment="CENTER">
+
+        <VBox spacing="8">
+            <Label text="Foods"/>
+            <CheckBox fx:id="cPizza" text="Pizza - 100"/>
+            <CheckBox fx:id="cBurger" text="Burger - 80"/>
+            <CheckBox fx:id="cFries" text="Fries - 65"/>
+            <CheckBox fx:id="cSoftDrinks" text="Soft drinks - 55"/>
+            <CheckBox fx:id="cTea" text="Tea - 50"/>
+            <CheckBox fx:id="cSundae" text="Sundae - 40"/>
+        </VBox>
+
+        <VBox spacing="8">
+            <Label text="Discounts"/>
+            <RadioButton fx:id="rb5" text="5%"/>
+            <RadioButton fx:id="rb10" text="10%"/>
+            <RadioButton fx:id="rb15" text="15%"/>
+            <RadioButton fx:id="rbNone" text="None" selected="true"/>
+        </VBox>
+
+    </HBox>
+
+    <Button fx:id="btnOrder"
+            text="Order"
+            onAction="#handleOrder"
+            maxWidth="150"/>
+
+</VBox>
